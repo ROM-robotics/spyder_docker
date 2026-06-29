@@ -2,7 +2,7 @@
 
 set -e
 
-IMAGE_NAME="rom_robotics/spyder"
+IMAGE_NAME="romrobotics/spyder"
 IMAGE_TAG="v1"
 
 echo "========================================"
